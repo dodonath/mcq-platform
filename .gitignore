@@ -1,0 +1,21 @@
+# Java and Maven
+**/target/
+*.class
+
+# Node and Vite
+**/node_modules/
+**/dist/
+
+# Local configuration and IDE files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.iml
+
+# Generated files
+*.log
+coverage/
+.DS_Store
+Thumbs.db
